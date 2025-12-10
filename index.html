@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio-Rogerio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="circulos"></div>
+
+    <nav class="navegacao">
+
+
+
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+
+            <li>
+                <a href="#projetos" class="menu-link">Projeto</a>
+            </li>
+
+            <li>
+                <a href="#contatos" class="menu-link">Contato</a>
+            </li>
+        </ul>
+
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+
+
+        <img src="img/rogerio.png" alt="foto Rogerio" class="foto-perfil">
+        <h1>Rogério Dos Santos</h1>
+        <p class="texto">Desenvolvedor Front-End </p>
+
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Tenho interesse na área de tecnologia da informação, estudo analise e desenvolvimento de sistemas com foco especial
+                em desenvolvimento de software e interfaces gráficas. Apresento iniciativa constante na busca
+                por novos conhecimentos, sobretudo nas linguagens e ferramentas essenciais para o desenvolvimento
+                de aplicações, como HTML, CSS, JavaScript, JavaFX e Java Swing.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus projetos</h2>
+        <div class="projetos-caixa">
+
+            <div class="projetos-card">
+                <img src="img/projeto.png" alt="projeto" class="projetos-img">
+                <div class="caixa-texto-projetos">
+                    <h3 class="info-projetos">Pizzaria</h3>
+                    <p class="paragrafo-projetos">Site moderno e bem estruturado</p>
+
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="img/projeto1.png" alt="projeto" class="projetos-img">
+                <div class="caixa-texto-projetos">
+                    <h3 class="info-projetos">Pizzaria</h3>
+                    <p class="paragrafo-projetos">Site moderno e bem estruturado</p>
+
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="img/projeto2.png" alt="projeto" class="projetos-img">
+                <div class="caixa-texto-projetos">
+                    <h3 class="info-projetos">Front-End</h3>
+                    <p class="paragrafo-projetos">Tela de login bem estruturda e estilizada.</p>
+
+                </div>
+            </div>
+
+            
+
+
+        </div>
+
+
+    </section>
+
+    <section id="contatos" class="contatos">
+
+        <h2 class="contatos-titulos">Entre em Contato</h2>
+
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua Mensagem" rows="6" id="mensagem"></textarea>
+
+            </div>
+
+            <button type="submit" class="btn">Enviar</button>
+
+
+        </form>
+
+
+
+    </section>
+
+    <script> 
+function enviarWhats(event) {
+    event.preventDefault();
+
+    const nome = document.getElementById('nome').value;
+    const mensagem = document.getElementById('mensagem').value;
+    const telefone = '5511941517361';
+
+    const texto = `Olá! Meu nome é ${nome}. ${mensagem}`;
+    const msgFormatada = encodeURIComponent(texto);
+
+    const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+
+    window.open(url, '_blank');
+}
+
+</script>
+
+</body>
+
+</html>
